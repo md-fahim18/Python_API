@@ -11,7 +11,7 @@
 # while i <=5:
 #     print("the number is:",i)
 #     i += 1
-i = 21
+# i = 21
 # for i in range(1, 51):
 #     if(i == 21):
 #         continue
